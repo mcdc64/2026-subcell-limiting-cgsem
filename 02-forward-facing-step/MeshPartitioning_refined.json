@@ -1,0 +1,12 @@
+{
+   "gmsh_filePath":"",
+   "gmsh_fileName":"supersonicForwardStep_refined",
+
+   "mesh_h5_filePath":"",
+   "mesh_h5_fileName":"supersonicForwardStep_refined",
+
+   "num_partitions":24,
+   "lineal_output":false,
+   "eval_mesh_quality":1
+}
+

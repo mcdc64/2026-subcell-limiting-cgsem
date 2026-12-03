@@ -1,0 +1,110 @@
+{
+   "type":"BluffBodySolver",
+
+   "mesh_h5_file_path":"",
+   "mesh_h5_file_name":"oat15a_buffet_p3",
+
+   "results_h5_file_path":"",
+   "results_h5_file_name":"gpuResultsTrue",
+
+   "final_istep":1e6,
+   "doGlobalAnalysis":false,
+   "doTimerAnalysis":false,
+
+   "save_logFile_first":1,
+   "save_logFile_step":100,
+
+   "save_resultsFile_first":1,
+   "save_resultsFile_step":10000,
+
+   "save_restartFile_first":10000,
+   "save_restartFile_step":10000,
+
+   "loadRestartFile":false,
+   "restartFile_to_load":1,
+
+   "continue_oldLogs":false,
+
+   "saveAvgFile":true,
+   "loadAvgFile":true,
+
+   "saveSurfaceResults":true,
+
+   "flag_type_les":"les_type_vreman",
+   "flag_fsp_jacobian":true,
+
+   "flag_lps_stab":true,
+   "use_high_pass_filter_stab":false,
+
+   "capturing_type": "capturing_type_fv",
+   "use_minmax_subcell_limiting": true,
+   "use_kuzmin_sequential_limiter": false,
+   "use_ducros_nodal_sensor": true,
+   "fv_positivity_factor":0.1,
+   "use_cautious_positivity": false,
+   "restrict_minmax_by_sensor":true,
+   "fixed_nodal_sensor": -1.0,
+   "entropy_damping_factor": 0.0,
+   "save_nodeScalarField_minmax": true,
+   "save_nodeScalarField_positivity_disp": true,
+
+   "flag_walave":false,
+   "flag_type_wmles":"wmles_type_reichardt",
+   "wmles_extype":"ex_type_face",
+   "period_walave":1.0,
+
+   "flag_trip_element":false,
+   "x_trip_o":0.07,
+   "y_trip_o":0.042,
+   "l_trip_x":0.001,
+   "l_trip_y":0.001,
+
+   "use_constant_dt":0,
+   "dt":1e-4,
+
+   "flag_implicit":0,
+   "implicit_solver":"implicit_solver_imex",
+   "flag_high_mach":true,
+   "maxIter":50,
+   "tol":1e-5,
+
+   "cfl_conv":0.9,
+   "cfl_diff":0.9,
+
+   "Cp":1004.0,
+   "Prt":0.72,
+   "v0":1.0,
+   "M":0.73,
+   "delta":1.0,
+   "rho0":1.0,
+   "Re":3e6,
+   "gamma_gas":1.4,
+   "aoa":3.5,
+
+   "have_witness":false,
+   "witness_inp_file_name":"witness.txt",
+   "witness_h5_file_name":"resultwit.h5",
+   "leapwit":10,
+   "nwit":325,
+   "wit_save_u_i":true,
+   "wit_save_pr":true,
+   "wit_save_rho":true,
+   "continue_witness":false,
+
+   "bouCodes":
+   [
+      {"id":1, "bc_type":"bc_type_slip_wall_model"},
+      {"id":2, "bc_type":"bc_type_far_field"},
+      {"id":3, "bc_type":"bc_type_far_field"}
+   ],
+
+   "buffer":
+   [
+      {"type":"east","min":30,"size":30},
+      {"type":"west","min":-20,"size":30},
+      {"type":"north","min":25,"size":30},
+      {"type":"south","min":-25,"size":30}
+   ]
+
+   
+}

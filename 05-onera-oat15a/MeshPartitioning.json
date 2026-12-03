@@ -1,0 +1,13 @@
+{
+   "gmsh_filePath":"",
+   "gmsh_fileName":"oat15a_buffet_p3",
+
+   "mesh_h5_filePath":"",
+   "mesh_h5_fileName":"oat15a_buffet_p3",
+
+   "num_partitions":30,
+   "eval_mesh_quality":1,
+   "lineal_output":false,
+   "uns_per_links":false
+}
+

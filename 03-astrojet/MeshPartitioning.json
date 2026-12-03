@@ -1,0 +1,13 @@
+{
+   "gmsh_filePath":"",
+   "gmsh_fileName":"astroJetMesh",
+
+   "mesh_h5_filePath":"",
+   "mesh_h5_fileName":"astroJetMesh",
+
+   "num_partitions":24,
+   "eval_mesh_quality":1,
+   "lineal_output":true,
+   "uns_per_links":false
+}
+
