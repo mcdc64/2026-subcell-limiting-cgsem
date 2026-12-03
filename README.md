@@ -20,7 +20,7 @@ gitlab.com/bsc_sod2d/sod2d_gitlab
 For reproducibility, the cases should be run with a specific commit of the repo. The commands shown below will (a) pull the repo and (b) checkout the relevant commit.
 ```
 git clone -b 306-add-lps-flux-for-subcell-limiting git@gitlab.com:bsc_sod2d/sod2d_gitlab.git
-git checkout e1e92b59bf5b6224516918d233e889bbb8f31294
+git checkout f28124f22cb4a37cf741376278e237fd5fb4e6cf
 ```
 
 ### Building SOD2D
