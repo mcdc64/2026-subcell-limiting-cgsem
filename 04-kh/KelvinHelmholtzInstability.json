@@ -1,0 +1,55 @@
+{
+   "type":"KelvinHelmholtzInstability",
+
+   "mesh_h5_file_path":"",
+   "mesh_h5_file_name":"khMesh",
+
+   "results_h5_file_path":"",
+   "results_h5_file_name":"positivityDucrosMinmax",
+
+   "final_istep":120001,   
+   "maxPhysTime":10.0,
+
+   "save_logFile_first":1,
+   "save_logFile_step":10,
+
+   "save_resultsFile_first":1,
+   "save_resultsFile_step":1200,
+
+   "save_restartFile_first":1200,
+   "save_restartFile_step":1200,
+
+   "loadRestartFile":false,
+   "restartFile_to_load":1,
+
+   "continue_oldLogs":false,
+
+   "saveAvgFile":true,
+   "loadAvgFile":false,
+
+   "saveSurfaceResults":false,
+
+   "flag_implicit":0,
+   "maxIter":20,
+   "tol":1e-3,
+
+   "flag_rk_ls":true,
+   "flag_high_mach":true,
+   "flag_rk_ls_stages":5,
+  
+   "flag_lps_stab":true,
+   "capturing_type": "capturing_type_fv",
+   "use_minmax_subcell_limiting": true,
+   "use_kuzmin_sequential_limiter": false,
+   "use_ducros_nodal_sensor": true,
+   "fv_positivity_factor":0.1,
+   "use_cautious_positivity": false,
+   "restrict_minmax_by_sensor":true,
+   "fixed_nodal_sensor": -1.0,
+   "entropy_damping_factor": 0.0,
+   "save_nodeScalarField_minmax": true,
+   "save_nodeScalarField_positivity_disp": true,
+
+   "cfl_conv":0.4,
+   "cfl_diff":0.4
+}

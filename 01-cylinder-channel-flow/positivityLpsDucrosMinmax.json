@@ -1,0 +1,66 @@
+{
+   "type":"SupersonicForwardStep",
+
+   "mesh_h5_file_path":"",
+   "mesh_h5_file_name":"cylSuperSonicStructured",
+
+   "results_h5_file_path":"",
+   "results_h5_file_name":"positivityLpsDucrosMinmax",
+
+   "final_istep":150001,
+
+   "save_logFile_first":1,
+   "save_logFile_step":10,
+
+   "save_resultsFile_first":1,
+   "save_resultsFile_step":10000,
+
+   "save_restartFile_first":5000,
+   "save_restartFile_step":5000,
+
+   "loadRestartFile":false,
+   "restartFile_to_load":1,
+
+   "continue_oldLogs":false,
+
+   "saveAvgFile":true,
+   "loadAvgFile":false,
+
+   "saveSurfaceResults":false,
+
+   "flag_implicit":0,
+   "maxIter":20,
+   "tol":1e-3,
+
+   "flag_rk_ls":true,
+   "flag_high_mach":true,
+   "flag_rk_ls_stages":5,
+  
+   "flag_lps_stab":true,
+   "capturing_type": "capturing_type_fv",
+   "use_minmax_subcell_limiting": true,
+   "use_kuzmin_sequential_limiter": false,
+   "use_ducros_nodal_sensor":true,
+   "restrict_minmax_by_sensor":true,
+   "use_cautious_positivity":false,
+   "fv_positivity_factor":0.1,
+   "fixed_nodal_sensor": -1.0,
+   "entropy_damping_factor": 0.0,
+
+   "save_nodeScalarField_minmax": true,
+   "save_nodeScalarField_positivity_disp": true,
+
+   "use_high_pass_filter_stab": false,
+
+   "cfl_conv":0.2,
+   "cfl_diff":0.2,
+
+   "bouCodes":
+   [
+      {"id":1, "bc_type":"bc_type_symmetry"},
+      {"id":2, "bc_type":"bc_type_far_field_supersonic"},
+      {"id":3, "bc_type":"bc_type_outflow_supersonic"},
+      {"id":4, "bc_type":"bc_type_symmetry"},
+      {"id":5, "bc_type":"bc_type_symmetry"}
+   ]
+}

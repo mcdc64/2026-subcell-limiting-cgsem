@@ -1,0 +1,62 @@
+{
+   "type":"AstrophysicalJet",
+
+   "mesh_h5_file_path":"",
+   "mesh_h5_file_name":"astroJetMesh",
+
+   "results_h5_file_path":"",
+   "results_h5_file_name":"positivityLps",
+
+   "final_istep":2000,   
+   "maxPhysTime":0.001,
+
+   "save_logFile_first":1,
+   "save_logFile_step":10,
+
+   "save_resultsFile_first":1000,
+   "save_resultsFile_step":500,
+
+   "save_restartFile_first":500000,
+   "save_restartFile_step":500000,
+
+   "loadRestartFile":true,
+   "restartFile_to_load":1,
+
+   "continue_oldLogs":false,
+
+   "saveAvgFile":true,
+   "loadAvgFile":false,
+
+   "saveSurfaceResults":false,
+
+   "flag_implicit":0,
+   "maxIter":20,
+   "tol":1e-3,
+
+   "flag_rk_ls":true,
+   "flag_high_mach":true,
+   "flag_rk_ls_stages":5,
+  
+   "flag_lps_stab":true,
+   "capturing_type": "capturing_type_fv",
+   "use_minmax_subcell_limiting": false,
+   "use_kuzmin_sequential_limiter": false,
+   "use_ducros_nodal_sensor": true,
+   "fv_positivity_factor":0.02,
+   "use_cautious_positivity": false,
+   "fixed_nodal_sensor": 0.0,
+   "entropy_damping_factor": 0.0,
+   "save_nodeScalarField_minmax": true,
+   "save_nodeScalarField_positivity_disp": true,
+
+   "Ma": 2156.92,
+
+   "cfl_conv":0.8,
+   "cfl_diff":0.8,
+
+   "bouCodes":
+   [
+      {"id":1, "bc_type":"bc_type_far_field_supersonic"},
+      {"id":2, "bc_type":"bc_type_outlet_supersonic"}
+   ]
+}

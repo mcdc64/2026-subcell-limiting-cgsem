@@ -1,0 +1,13 @@
+{
+   "gmsh_filePath":"",
+   "gmsh_fileName":"khMesh",
+
+   "mesh_h5_filePath":"",
+   "mesh_h5_fileName":"khMesh",
+
+   "num_partitions":24,
+   "eval_mesh_quality":1,
+   "lineal_output":true,
+   "uns_per_links":false
+}
+
