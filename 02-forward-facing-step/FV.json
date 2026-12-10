@@ -49,8 +49,8 @@
    "save_nodeScalarField_minmax": true,
    "save_nodeScalarField_positivity_disp": true,
 
-   "cfl_conv":0.5,
-   "cfl_diff":0.5,
+   "cfl_conv":2.0,
+   "cfl_diff":2.0,
 
    "bouCodes":
    [
