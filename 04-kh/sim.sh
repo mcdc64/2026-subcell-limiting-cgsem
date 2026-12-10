@@ -15,5 +15,5 @@ module load $HDF5_MODULE
 
 export SLURM_CPU_BIND=none
 
-mpirun -n 24 $SOD2D_SRC_DIR KelvinHelmholtzInstability.json
+mpirun -n 24 $SOD2D_P7 KelvinHelmholtzInstability.json
 

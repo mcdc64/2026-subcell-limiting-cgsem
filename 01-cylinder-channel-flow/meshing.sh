@@ -18,7 +18,7 @@ module load $PYTHON_MODULE
 gmsh_script_name="cylSuperSonicStructured"
 
 gmsh $gmsh_script_name.geo -o $gmsh_script_name.msh -0
-python $GMSH2SOD2D $gmsh_script_name -r 3 -p 3
+python $GMSH2SOD2D $gmsh_script_name -r 4 -p 5
 
 module load $HDF5_MODULE
 mpirun -np 1 $MESH_CONVERSOR MeshPartitioning.json

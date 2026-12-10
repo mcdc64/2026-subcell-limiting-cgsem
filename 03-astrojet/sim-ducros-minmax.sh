@@ -16,5 +16,5 @@ module load $HDF5_MODULE
 export SLURM_CPU_BIND=none
 
 
-mpirun -n 24 $SOD2D_SRC_DIR positivityDucrosMinmax.json
+mpirun -n 24 $SOD2D_P3 positivityDucrosMinmax.json
 
