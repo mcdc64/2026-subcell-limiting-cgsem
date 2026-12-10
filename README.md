@@ -36,7 +36,7 @@ Finally, to generate the meshes used in the cases, the repo requires access to S
 
 ## Generating Meshes
 
-To generate the meshes for the simulations, run the `meshing.sh` script in the folder of each case. Note that you will need to set the locations of your cluster's gmsh and HDF5 modules in `path.sh`. You can set the number of ranks to partition the mesh in `MeshPartitioning.json` - this will also change the number of processes needed to run the case.
+To generate the meshes for the simulations, run the `meshing.sh` script in the folder of each case. Note that you will need to set the locations of your cluster's gmsh and HDF5 modules in `paths.sh`. You can set the number of ranks to partition the mesh in `MeshPartitioning.json` - this will also change the number of processes needed to run the case.
 
 ## Running Cases
 
