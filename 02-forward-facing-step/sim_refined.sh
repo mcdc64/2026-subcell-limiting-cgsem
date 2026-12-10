@@ -1,12 +1,12 @@
 #!/bin/bash
-#SBATCH --job-name=ffs-12
+#SBATCH --job-name=ffs-02
 #SBATCH --time=3:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=24
 
 #SBATCH --chdir=.
-#SBATCH --output=mms_logs_%J.out
-#SBATCH --error=mms_logs_%J.err
+#SBATCH --output=ffs_logs_%J.out
+#SBATCH --error=ffs_logs_%J.err
 #SBATCH --partition=standard
 
 source ../paths.sh

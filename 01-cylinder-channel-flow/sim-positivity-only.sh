@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=cyl-01-pos
+#SBATCH --job-name=cyl-01
 #SBATCH --time=48:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=24

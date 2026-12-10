@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=ffs-12
+#SBATCH --job-name=ffs-02
 #SBATCH --time=3:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=24

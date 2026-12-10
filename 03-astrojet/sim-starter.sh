@@ -1,12 +1,12 @@
 #!/bin/bash
-#SBATCH --job-name=03-astr
+#SBATCH --job-name=ast-03
 #SBATCH --time=1:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=24
 
 #SBATCH --chdir=.
-#SBATCH --output=mms_logs_%J.out
-#SBATCH --error=mms_logs_%J.err
+#SBATCH --output=astr_logs_%J.out
+#SBATCH --error=astr_logs_%J.err
 #SBATCH --partition=standard
 
 source ../paths.sh

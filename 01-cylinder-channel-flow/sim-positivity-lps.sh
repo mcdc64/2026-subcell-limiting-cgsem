@@ -1,12 +1,12 @@
 #!/bin/bash
-#SBATCH --job-name=cyl-01-pos
+#SBATCH --job-name=cyl-01
 #SBATCH --time=48:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=24
 
 #SBATCH --chdir=.
-#SBATCH --output=mms_logs_%J.out
-#SBATCH --error=mms_logs_%J.err
+#SBATCH --output=cyl_logs_%J.out
+#SBATCH --error=cyl_logs_%J.err
 #SBATCH --partition=standard
 
 source ../paths.sh

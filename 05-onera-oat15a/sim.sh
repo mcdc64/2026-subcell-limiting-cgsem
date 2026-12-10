@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=buf-10
+#SBATCH --job-name=buf-05
 #SBATCH --time=72:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=30
