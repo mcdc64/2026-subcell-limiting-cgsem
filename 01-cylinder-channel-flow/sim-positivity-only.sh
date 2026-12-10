@@ -5,8 +5,8 @@
 #SBATCH --ntasks=24
 
 #SBATCH --chdir=.
-#SBATCH --output=mms_logs_%J.out
-#SBATCH --error=mms_logs_%J.err
+#SBATCH --output=cyl_logs_%J.out
+#SBATCH --error=cyl_logs_%J.err
 #SBATCH --partition=standard
 
 source ../paths.sh
