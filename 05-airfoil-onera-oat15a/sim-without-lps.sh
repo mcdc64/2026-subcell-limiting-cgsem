@@ -15,4 +15,4 @@ module load $HDF5_MODULE
 
 export SLURM_CPU_BIND=none
 
-mpirun -n 30 $SOD2D_P3 onera-oat15a.json
+mpirun -n 30 $SOD2D_P3 onera-oat15a-with-lps.json

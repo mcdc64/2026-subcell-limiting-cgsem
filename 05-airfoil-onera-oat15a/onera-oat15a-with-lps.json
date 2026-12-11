@@ -5,7 +5,7 @@
    "mesh_h5_file_name":"oat15a_buffet_p3",
 
    "results_h5_file_path":"",
-   "results_h5_file_name":"gpuResultsTrue",
+   "results_h5_file_name":"results",
 
    "final_istep":1e6,
    "doGlobalAnalysis":false,
