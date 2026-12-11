@@ -15,7 +15,7 @@ The most expensive cases (01: supersonic cylinder channel flow and 05: ONERA OAT
 Access to GPU acceleration is not explicitly required, but will make the cases run faster.
 
 ## SOD2D setup
-SOD2D is a continuous Galerkin solver for the Navier-Stokes equations, used in the paper to demonstrate the subcell limiting method for stabilisation of pathological CFD cases. The source code can be found at 
+SOD2D is a continuous Galerkin spectral element solver for the Navier-Stokes equations, used in the paper to demonstrate the subcell limiting method for stabilisation of pathological CFD cases. The source code can be found at 
 ```
 gitlab.com/bsc_sod2d/sod2d_gitlab
 ```
