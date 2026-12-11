@@ -59,7 +59,7 @@
    [
       {"id":1, "bc_type":"bc_type_symmetry"},
       {"id":2, "bc_type":"bc_type_far_field_supersonic"},
-      {"id":3, "bc_type":"bc_type_outflow_supersonic"},
+      {"id":3, "bc_type":"bc_type_outlet_supersonic"},
       {"id":4, "bc_type":"bc_type_symmetry"},
       {"id":5, "bc_type":"bc_type_symmetry"}
    ]
