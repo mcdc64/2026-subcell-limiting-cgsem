@@ -7,14 +7,14 @@
    "results_h5_file_path":"",
    "results_h5_file_name":"positivityDucrosMinmax",
 
-   "final_istep":2000,   
+   "final_istep":2500,   
    "maxPhysTime":0.001,
 
    "save_logFile_first":1,
    "save_logFile_step":10,
 
    "save_resultsFile_first":1000,
-   "save_resultsFile_step":500,
+   "save_resultsFile_step":100,
 
    "save_restartFile_first":500000,
    "save_restartFile_step":500000,

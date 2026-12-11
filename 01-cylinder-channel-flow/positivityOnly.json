@@ -13,7 +13,7 @@
    "save_logFile_step":10,
 
    "save_resultsFile_first":1,
-   "save_resultsFile_step":10000,
+   "save_resultsFile_step":5000,
 
    "save_restartFile_first":5000,
    "save_restartFile_step":5000,
